@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rehberini bul | Hukuk Notu</title><meta name="description" content="Hukuk Notu videolarındaki tüm yazılı rehberler.">
+<link rel="icon" href="../logo.png"><link rel="stylesheet" href="../style.css"></head>
+<body><header class="top"><a class="brand" href="../"><img src="../logo.png" alt=""><span>HUKUK NOTU</span></a><nav><a href="../">Rehberler</a></nav></header>
+<main><section class="hero"><img src="../logo.png" alt=""><div><h1>Rehberini bul</h1><p>Videoda söylenen rehber numarasını yaz ya da listeden seç.</p></div></section>
+<input id="q" class="search" type="search" inputmode="search" placeholder="Rehber no ya da konu (ör. 026, icra, kira)" aria-label="Rehber ara">
+<p class="lead">İlk rehberler çok yakında burada.</p><ul class="grid" id="list"></ul>
+<script>{const q=document.getElementById('q'),li=[...document.querySelectorAll('#list li')];q.addEventListener('input',()=>{const v=q.value.toLocaleLowerCase('tr').trim();for(const l of li)l.hidden=!!v&&!l.dataset.k.includes(v)})}</script></main>
+<footer><p><b>Hukuk Notu</b> · Haklarını sade dille öğren.</p><p class="small">Bu sitedeki içerikler genel bilgilendirme amaçlıdır, hukuki danışmanlık değildir. Ekranlar temsilî eğitim ekranıdır; kişisel veriler maskelenmiş, tutarlar temsilîdir. Somut durumun için bir avukata ya da ilgili kuruma danış.</p></footer>
+</body></html>
